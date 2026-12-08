@@ -1,4 +1,4 @@
-RNA-seq Meta-analysis Pipeline
+RNA-seq Meta-analysis Pipeline (1. Metafor_Random_Effects-Meta-analysis)
 
 This repository provides R script for performing a random-effects meta-analysis of differential gene expression across multiple RNA-seq studies.
 
